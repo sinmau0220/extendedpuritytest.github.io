@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "label": "假資料示範（價格純供測試）",
+  "prefixes": [
+    { "id": "p1", "label": "測試前綴一" },
+    { "id": "p2", "label": "測試前綴二" }
+  ],
+  "suffixes": [
+    { "id": "q1", "label": "測試後綴一" },
+    { "id": "q2", "label": "測試後綴二" }
+  ],
+  "rules": [
+    { "label": "三項組合", "prefixes": ["p1", "p2"], "suffixes": ["q1"], "grade": "S", "price": { "min": 30, "max": 40, "currency": "測試幣" } },
+    { "label": "兩項組合", "prefixes": ["p1"], "suffixes": ["q1"], "grade": "A", "price": { "min": 10, "max": 20, "currency": "測試幣" } },
+    { "label": "另一組合", "prefixes": ["p2"], "suffixes": ["q2"], "grade": "B", "price": { "min": 1, "max": 5, "currency": "測試幣" } }
+  ]
+}
